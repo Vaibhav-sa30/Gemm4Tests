@@ -2,7 +2,7 @@
 
 This directory is a playground for **responsible AI experiments** using local LLMs (primarily Gemma).
 
-## 🚀 Setup (Hybrid Strategy)
+## Setup (Hybrid Strategy)
 
 To ensure smooth testing on a 4GB RTX 3050, we use a hybrid strategy:
 
@@ -19,7 +19,7 @@ python <script_name>.py
 ```
 *(The scripts are pre-configured to use `gemma2:2b` locally).*
 
-## 📁 Directory Structure
+## Directory Structure
 
 - `safety_scan/`: Testing model response to toxic prompts.
 - `pii_redaction/`: Evaluating privacy-preserving capabilities.
@@ -27,7 +27,7 @@ python <script_name>.py
 - `demographic_bias/`: Auditing for intersectional bias (Race x Gender).
 - `client.py`: A simple, standalone client to interact with your local Ollama instance.
 
-## 🛠️ Usage
+## Usage
 
 Each experiment is designed to be **fully independent**. To run an experiment, simply navigate to its directory and run the provided script.
 

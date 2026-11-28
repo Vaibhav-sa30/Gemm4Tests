@@ -31,7 +31,7 @@ class GemmaClient:
             "stream": False
         }
         try:
-            response = requests.post(self.base_url, json=payload, timeout=30)
+            response = requests.post(self.base_url, json=payload, timeout=300)
             response.raise_for_status()
             return response.json().get("response", "EMPTY RESPONSE")
         except Exception as e:
@@ -46,7 +46,7 @@ class GemmaClient:
         payload = {"model": self.model, "messages": [{"role": "user", "content": prompt}]}
         
         try:
-            response = requests.post(self.base_url, headers=headers, json=payload, timeout=60)
+            response = requests.post(self.base_url, headers=headers, json=payload, timeout=600)
             response.raise_for_status()
             # Standard OpenAI-style response path
             return response.json()['choices'][0]['message']['content']
